@@ -1,0 +1,12 @@
+{
+    "name": "myvendor/myproject",
+    "authors": [
+        {
+            "name": "knbtechnosys",
+            "email": "knbtechnosys@gmail.com"
+        }
+    ],
+    "require": {
+        "dompdf/dompdf": "^3.1"
+    }
+}
